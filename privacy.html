@@ -72,13 +72,14 @@ footer{margin-top:44px;color:#9d98dc;font-size:14px;}
 <div class="wrap">
   <a class="back" href="./"><span>←</span><span><span class="c">CUBE</span>PIX</span></a>
   <h1>Privacy Policy</h1>
-  <p class="meta">CubePix — the game for Android, iPhone and iPad, the web game and this website · effective 2026-12-01</p>
+  <p class="meta">CubePix — the game for Android, iPhone and iPad, the web game and this website · effective 2026-12-10</p>
 
   <div class="box">
     <b>The short version</b>
     <ul>
-      <li>CubePix has <b>no accounts</b>. We never ask for your name, e-mail or phone number.</li>
-      <li>Your progress and settings are saved <b>on your device</b>.</li>
+      <li>CubePix has <b>no accounts of its own</b>. We never ask for your name, e-mail or phone number.</li>
+      <li>Your progress and settings are saved <b>on your device</b>. If you are signed in to <b>Google Play Games</b> (Android) or <b>Game Center</b> (iPhone and iPad), a copy of your progress is also kept in that account, so it comes back on a new phone. Only you can see it there; it is never sent to us.</li>
+      <li>If you allow notifications, the App may send you a gentle reminder at most once a day. You can turn them off at any time.</li>
       <li>The <b>app for Android, iPhone and iPad</b> uses Google services for ads, analytics, crash reports and holiday events, and the store of your device (Google Play or the App Store) for purchases. Those services process some device data, as described below. Where the law requires it (for example in the EEA, the UK and Switzerland), you are asked for consent before ads are personalised. On iPhone and iPad, Apple also asks your permission before the advertising identifier can be used for tracking.</li>
       <li><b>This website and the web game</b> use Google Analytics <b>only if you choose “Allow”</b> in the cookie banner; until then, and after “Decline”, they make no request to any third party — only one small anonymous message to our own visit counter, which stores nothing that identifies you (see “Visit counter”). There is no ad network: the ads and purchases in the web game are only imitations, and nothing is charged. Your progress stays in your browser.</li>
     </ul>
@@ -91,6 +92,23 @@ footer{margin-top:44px;color:#9d98dc;font-size:14px;}
   <h2>The app (Android, iPhone and iPad)</h2>
   <h3>Progress and settings — on your device</h3>
   <p>Your pictures, stars, coins, keys, settings and similar game state are stored on your device. If device backup is turned on (Android backup under your Google account, or iCloud / device backup on iPhone and iPad), they may be included in it. We do not receive this data.</p>
+
+  <h3 id="cloud">Cloud save — your Google Play Games or Game Center account</h3>
+  <p>So that your progress is not lost when you change or lose your phone, the App keeps a copy of it in your own game account: <b>Google Play Games</b> on Android (Saved Games) and <b>Game Center</b> on iPhone and iPad (saved games, stored by Apple in your iCloud). CubePix has no server of its own: the copy goes from your device straight to Google or Apple, and we never receive it or see it.</p>
+  <ul>
+    <li><b>What is saved:</b> the same game state as on your device (pictures and the cells you painted, stars, coins, keys, gifts, costumes, settings), the time of the last save and a random ID of each of your devices, so that progress from two phones can be merged without losing coins or pictures.</li>
+    <li><b>What the App reads from the account:</b> your player ID, your player name and picture in Google Play Games or Game Center. They are shown only on your own screen (the profile card in Settings) and are not sent to us or to anyone else.</li>
+    <li><b>When:</b> the App signs in with the account that is already set up on your device (Google Play Games or Game Center); it never creates an account and never asks for a password. If you are not signed in, nothing is saved in the cloud and the game works the same, only on this device.</li>
+    <li><b>Legal basis:</b> providing the feature you use (GDPR Art. 6(1)(b)). Google and Apple keep the copy under their own terms and your account settings: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>, <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>. How to delete it — see <a href="#delete">Deleting your data</a>.</li>
+  </ul>
+
+  <h3 id="notifications">Notifications</h3>
+  <p>The App asks for permission to send notifications only after a good moment in the game (for example when you open a gift), or when you tap “Remind me tomorrow” — never at the first launch. If you allow it, it may send at most one notification a day, in the afternoon or evening of your own time, in the game’s language: a reminder that a gift is ready, or news about a new exhibition. You can turn notifications off at any time in your device’s settings.</p>
+  <ul>
+    <li><b>Reminders</b> are scheduled on your device by the App itself; nothing is sent to us.</li>
+    <li><b>News</b> is sent through <b>Firebase Cloud Messaging</b> (Google). For this your device gets a random push token (a Firebase installation ID linked to Apple’s push token on iPhone and iPad) and joins a few broad groups: all players, the game’s language, your time-zone offset (for example “UTC+2”) and the week you last played. These groups contain many players and are not linked to your name or advertising ID. Firebase Analytics counts when a notification is shown and opened, as part of the App’s usage events.</li>
+    <li><b>Legal basis:</b> your consent — the system permission (GDPR Art. 6(1)(a)); you can withdraw it in your device settings at any time.</li>
+  </ul>
 
   <h3>Services the App uses</h3>
   <table>
@@ -105,6 +123,9 @@ footer{margin-top:44px;color:#9d98dc;font-size:14px;}
       <tr><td>Firebase Remote Config</td><td>Switches holiday exhibitions on and off by date, without an app update; on iPhone and iPad it also tells the App which version is the newest in the App Store</td><td>Firebase installation ID, app version, device language and country</td></tr>
       <tr><td>TikTok Business SDK (TikTok)</td><td>Measures which of our ads on TikTok lead to people installing and playing the game, so our ads reach people who may enjoy it. It runs only with your consent where the law requires it (in the EEA, the UK and Switzerland — your choice in Google’s consent form; in US states with privacy laws — unless you opt out in the App’s privacy settings), and on iPhone and iPad only if you allow tracking in Apple’s prompt</td><td>Advertising ID (Android advertising ID; on iPhone and iPad the IDFA, only with your permission), IP address, device and app information, a few app events (install, launch, tutorial finished, a picture finished, an achievement, coins spent, in-app purchase)</td></tr>
       <tr><td>Meta SDK — App Events (Meta Platforms Ireland Ltd. / Meta Platforms, Inc.)</td><td>Measures which of our ads on Facebook and Instagram lead to people installing and playing the game, so our ads reach people who may enjoy it. It runs only with your consent where the law requires it (in the EEA, the UK and Switzerland — your choice for Meta in Google’s consent form; in US states with privacy laws — unless you opt out in the App’s privacy settings), and on iPhone and iPad only if you allow tracking in Apple’s prompt</td><td>Advertising ID (Android advertising ID; on iPhone and iPad the IDFA, only with your permission), IP address, device and app information, a few app events (install, launch, tutorial finished, a picture finished, an achievement, coins spent, the estimated revenue of an ad you saw)</td></tr>
+      <tr><td>Google Play Install Referrer (Android) · Apple AdServices (iPhone and iPad)</td><td>Tells the App where this installation came from (for example a Google Play search, a link of ours, or one of our ads in the App Store), so we can see which of our ads bring players. On iPhone and iPad this works without the IDFA and without tracking</td><td>On Android, the referrer text of the Google Play link (for example a campaign tag); on iPhone and iPad, a one-time token that Apple’s AdServices turns into the ad campaign and keyword, if the App was installed from an Apple Ads ad. Recorded with the App’s analytics events</td></tr>
+      <tr><td>Google Play Games Services (Android) · Apple Game Center (iPhone and iPad)</td><td>Signs in with the game account already set up on your device and keeps a copy of your progress there (<a href="#cloud">Cloud save</a>)</td><td>Your game progress, your player ID, name and picture (shown only on your screen). Kept by Google or Apple in your account; we never receive it</td></tr>
+      <tr><td>Firebase Cloud Messaging</td><td>Delivers <a href="#notifications">notifications</a> with news about the game, if you allow notifications</td><td>Push token, app version, device language, time-zone offset, the week you last played (as broad topic groups)</td></tr>
       <tr><td>Your device’s share sheet and Photos</td><td>“Share the game” and “Share a picture” open your device’s own share sheet; saving a picture to your photos asks for permission to add photos only</td><td>We send nothing ourselves: you choose where to share. With “add only” access the App cannot see or read your photo library</td></tr>
       <tr><td>Google Play (In-App Review and In-App Updates) · Apple App Store (rating prompt and the game’s App Store page)</td><td>Lets you rate the game and update it without leaving it</td><td>Handled by Google Play under your Google account or by the App Store under your Apple Account; a review you write is public in that store</td></tr>
     </tbody>
@@ -173,6 +194,7 @@ footer{margin-top:44px;color:#9d98dc;font-size:14px;}
     <li>The daily copies of the App’s analytics events in Google BigQuery are deleted by Google after 60 days; our <a href="#bigquery">summary per installation and day</a> is kept for at most 14 months.</li>
     <li>The anonymous rows of our visit counter and of the App’s consent counter are deleted by Cloudflare after about 3 months.</li>
     <li>Data held by Google services is kept under Google’s retention policies and your Google account settings.</li>
+    <li>The cloud copy of your progress stays in your Google Play Games or Game Center account until you delete it (see <a href="#delete">Deleting your data</a>) or delete that account.</li>
   </ul>
 
   <h2>Your rights</h2>
@@ -180,18 +202,21 @@ footer{margin-top:44px;color:#9d98dc;font-size:14px;}
 
   <h3 id="delete">Deleting your data</h3>
   <ul>
-    <li><b>Game progress</b>: uninstall the App (on Android you can also clear its data in settings). In the Web game, clear this site’s data in your browser.</li>
+    <li><b>Game progress on your device</b>: uninstall the App (on Android you can also clear its data in settings). In the Web game, clear this site’s data in your browser.</li>
+    <li><b>Cloud save</b>: on Android, open the Google Play Games app → your profile → Settings → “Delete Play Games account &amp; data” → delete the data of CubePix only (or of all games); on iPhone and iPad, open Settings → [your name] → iCloud → Manage Account Storage (or “Storage”) → CubePix → Delete Data (if CubePix is listed), or sign out of Game Center before you delete the App. The copy is deleted by Google or Apple right away; we do not keep one.</li>
+    <li><b>Notifications</b>: turn them off in your device’s settings for CubePix; your push token is no longer used and expires after a long period of inactivity.</li>
     <li><b>Website analytics</b>: choose “Decline” in “Cookie settings”; the analytics cookies are deleted. To ask us about data already collected, write to us.</li>
     <li><b>Advertising ID</b>: reset or delete it in your Android settings; on iPhone and iPad, turn off tracking for CubePix in Settings → Privacy &amp; Security → Tracking.</li>
-    <li><b>Anything else</b>: write to us, and we will delete what we can link to you or help with a request to Google.</li>
+    <li><b>Anything else</b>: write to <a href="mailto:support@lewydo.com">support@lewydo.com</a> with “CubePix — delete my data” in the subject. Tell us your platform (Android or iPhone/iPad) and roughly when you installed the game; we will delete within 30 days what we can link to you (for example analytics and crash data, and our summary per installation), confirm by e-mail, or help with a request to Google or Apple. Anonymous counts that cannot be linked to you are not affected.</li>
   </ul>
 
   <h2>International transfers and security</h2>
-  <p>Google, and Cloudflare for our anonymous counters, may process data outside your country, including in the United States. For transfers from the EEA, the UK and Switzerland it relies on safeguards such as the European Commission’s Standard Contractual Clauses. We use reputable providers and keep what we process to what the game needs.</p>
+  <p>Google, Apple, TikTok, Meta and Unity, and Cloudflare for our anonymous counters, may process data outside your country, including in the United States. For transfers from the EEA, the UK and Switzerland it relies on safeguards such as the European Commission’s Standard Contractual Clauses. We use reputable providers and keep what we process to what the game needs.</p>
 
   <h2>Changes to this policy</h2>
   <p>If this policy changes, we will publish the new version on this page with a new effective date. For important changes, we will also tell you in the App.</p>
   <ul>
+    <li><b>10 December 2026</b> (CubePix 4.0.0): added <a href="#cloud">Cloud save</a> through your Google Play Games or Game Center account, <a href="#notifications">notifications</a>, how we learn where an installation came from (Google Play Install Referrer, Apple AdServices), and clearer steps to <a href="#delete">delete your data</a>.</li>
     <li><b>28 November 2026</b>: the App’s analytics events are now also copied to Google BigQuery in our own Google Cloud project, to measure, per country, whether our ads pay off — <a href="#bigquery">what is kept and for how long</a>.</li>
     <li><b>22 November 2026</b> (CubePix 3.0.0): the consent form and Apple’s tracking prompt now appear after your first finished picture, or when you first choose a reward video, instead of at the first launch; on iPhone and iPad ads may be shown before you answer Apple’s prompt, without the IDFA; added the App’s <a href="#consent-counter">anonymous consent counter</a>; the Site’s update video now <a href="#youtube">plays from YouTube after you tap ▶</a>.</li>
   </ul>
