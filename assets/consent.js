@@ -196,9 +196,10 @@
     root.classList.add("cpc-open");
     // смуга на всю ширину знизу (06.11.2026): сторінка сайту отримує знизу місце під неї — підвал не ховається; веб-гра розкладається сама
     if (MODE !== "play") document.body.style.paddingBottom = box.offsetHeight + "px";
+    root.style.setProperty("--cpc-h", box.offsetHeight + "px");   // меню шапки (мови, розділи) закінчуються над смугою — останній рядок видно
     if (force) { var b = box.querySelector('[data-cpc="' + (state || "granted") + '"]'); if (b) try { b.focus({ preventScroll: true }); } catch (e) { /* */ } }
   }
-  function hide() { open = false; box.hidden = true; root.classList.remove("cpc-open"); if (MODE !== "play") document.body.style.paddingBottom = ""; }
+  function hide() { open = false; box.hidden = true; root.classList.remove("cpc-open"); root.style.removeProperty("--cpc-h"); if (MODE !== "play") document.body.style.paddingBottom = ""; }
   function choose(v) {
     hit(v === "granted" ? "allow" : "decline", state);   // our counter: c is the choice BEFORE this tap
     state = v; save(v); hide();
