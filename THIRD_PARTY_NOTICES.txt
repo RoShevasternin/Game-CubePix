@@ -53,7 +53,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-3) Fonts — Tektur, Exo 2, M PLUS 1, Noto Sans, Noto Sans KR, Noto Sans TC, Noto Sans SC, Nunito, Inter: SIL Open Font License 1.1
+3) Fonts — Tektur, Exo 2, M PLUS 1, Noto Sans, Noto Sans KR, Noto Sans TC, Noto Sans SC, Nunito, Inter, Ysabeau, Alegreya Sans: SIL Open Font License 1.1
    (https://openfontlicense.org). Loaded from Google Fonts; a subset of Nunito (the letters of the Lewydo
    wordmark and slogan) is embedded in the game.
 
@@ -64,6 +64,9 @@ SOFTWARE.
    glockenspiel, viola and cello sections) from VSCO 2: Community Edition by Versilian Studios (Sam Gossner);
    the Upright Piano was sampled by Simon Dalzell (Ivy Audio). Released under CC0 1.0 — no rights reserved;
    credit given with thanks. https://github.com/sgossner/VSCO-2-CE · http://vis.versilstudios.net/vsco-community.html
+
+6) circle-flags — the shapes of the language flags (redrawn as porcelain badges). MIT License, Copyright (c) HatScripts.
+   https://github.com/HatScripts/circle-flags · the full text: tools/look/flags/LICENSE.md, the same terms as the MIT text above
 
 This website (not the game) also uses:
 
